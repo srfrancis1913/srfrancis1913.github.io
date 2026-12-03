@@ -1,0 +1,20 @@
+body{
+  padding: 25px;
+}
+.title {
+	color: #c45c79;
+}
+
+img {width: 200px;}
+
+.test-class{ 
+  color: rgb(43, 226, 205);
+  font-size: 50px;
+}
+
+#section {
+  background:  orange;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-around;
+}
